@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.zychen027.configmanager.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ProfileAccessor",
+    "ProfileMixin",
+    "ProfilesMixin",
+    "ProfilesTabMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

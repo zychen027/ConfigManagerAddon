@@ -1,0 +1,9 @@
+{
+  "description": "Import and export Meteor Client profiles as .nbt files",
+  "tags": ["Utility"],
+  "supported_versions": [
+    "1.21.1",
+    "1.21.4",
+    "1.21.8"
+  ]
+}

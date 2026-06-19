@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "config-manager",
+  "version": "${version}",
+  "name": "Config Manager",
+  "description": "Import and export Meteor Client profiles as .nbt files.",
+  "authors": [
+    "zychen027"
+  ],
+  "contact": {
+    "sources": "https://github.com/zychen027/config-manager"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.zychen027.configmanager.ConfigManagerAddon"
+    ]
+  },
+  "mixins": [
+    "config-manager.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "120,200,120",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "${mc_targets}",
+    "meteor-client": "*"
+  }
+}
